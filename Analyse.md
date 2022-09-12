@@ -1,6 +1,7 @@
 # Analyse
 
-[IMG_1313 Large](https://user-images.githubusercontent.com/62908209/189637157-74172e38-92d4-447f-aee3-20fdc0cbf7e0.jpeg)
+<img src ="https://user-images.githubusercontent.com/62908209/189637355-8b03a112-cef7-430c-8fe1-f255fc6ad449.jpeg">
+
 
 
 
