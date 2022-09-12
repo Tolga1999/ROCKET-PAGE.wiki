@@ -1,8 +1,12 @@
-# Analyse
+# Analyse <img src="https://user-images.githubusercontent.com/62908209/189648613-64dd8550-5758-42a2-917f-e73ba2454f37.png">
+
+
 
 * ### De opdracht is om een website te maken met alle visitekaartjes uit de squad.
 We hebben een team canvas gemaakt om elkaar beter te begrijpen en wat we verwachten van elkaar.
 
+
+***
 
 
 * Team Canvas
