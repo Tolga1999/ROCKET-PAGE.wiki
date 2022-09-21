@@ -8,13 +8,13 @@ Dit is ons eerste project en zeker nu iedereen nog niet even veel kennis heeft o
 
 <img alt="Oorspronkelijke schets" src="https://user-images.githubusercontent.com/62908209/190371598-e32df403-dd45-497c-b86b-8d1d8bc5f943.JPG" >
 
-###  Deze hebben we uitgewerkt naar een iets meer gedetailleerde schets zoals hieronder te zien
+###  Deze hebben we uitgewerkt naar een iets meer gedetailleerde schets zoals hieronder te zien:
 
 <img alt="Final schets" src="https://user-images.githubusercontent.com/62908209/190374268-2ace8e80-7a29-4d4a-a695-7384094082ab.JPG">
 
 Gaandeweg is het ontwerp natuurlijk wel wat veranderd. Tijdens het bouwen kom je er altijd achter dat dingen anders of beter kunnen. Elementen worden toegevoegd, weggehaald en dan toch weer toegevoegd. Zo gaat dat in elk project. Maar in de grote lijnen volgen we nog steeds het oorspronkelijke ontwerp. 
 
-Hieronder zie je 2 screenshots van het eind resultaat. In de eerste foto is het "Normaal overzicht" te zien, en de 2e het Gallerij overzicht.
+Hieronder zie je 2 screenshots met daarin het eindresultaat. In de eerste foto is het "Normaal overzicht" te zien, en de 2e het Gallerij overzicht.
 
 ### Normale overzicht
 
