@@ -20,7 +20,7 @@ Gaandeweg is het ontwerp natuurlijk wel wat veranderd. Tijdens het bouwen kom je
 
 Hieronder zie je 2 screenshots met daarin het eindresultaat. In de eerste foto is het "Normaal overzicht" te zien, en de 2e het Gallerij overzicht.
 
-# Normale overzicht
+# Normaal overzicht
 
 <img alt="Normale overzicht" src="https://user-images.githubusercontent.com/112856412/191473614-d00998f7-cc6e-4edf-bb38-c07c7ff0d5ad.png">
 
