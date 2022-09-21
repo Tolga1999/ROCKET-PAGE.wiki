@@ -1,3 +1,5 @@
+# Kick-off
+
 Wij hebben met een groepje van vijf allemaal schetsen gemaakt, we hebben persoonlijk allemaal de schetsen gedeeld en besproken.
 Naast dat we het ontwerp niet te standaard wouden houden, hielden we er ook rekening mee dat we maar 2 weken hebben om de squad page neer te zetten. 
 
