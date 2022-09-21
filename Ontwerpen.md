@@ -22,9 +22,15 @@ Hieronder zie je 2 screenshots met daarin het eindresultaat. In de eerste foto i
 
 # Normaal overzicht
 
-<img alt="Normale overzicht" src="https://user-images.githubusercontent.com/112856412/191473614-d00998f7-cc6e-4edf-bb38-c07c7ff0d5ad.png">
+<img alt="Normaal overzicht" src="https://user-images.githubusercontent.com/112856412/191473614-d00998f7-cc6e-4edf-bb38-c07c7ff0d5ad.png">
 
 # Gallerij overzicht
 
 <img alt="Gallerij overzicht" src="https://user-images.githubusercontent.com/112856412/191473656-7fb36aa8-1b72-4bb3-a48c-43049a350b09.png">
+
+# Tablet Versie
+
+<img width="49%" alt="Tablet Normaal overzicht" src="https://user-images.githubusercontent.com/112856412/191479035-b7db7571-e988-41e7-bac7-5043fb0f2799.png">
+<img width="49%" alt="Tablet Gallerij overzicht" src="https://user-images.githubusercontent.com/112856412/191479040-591729a1-9325-4d60-89b6-981f3cd5f610.png">
+
 
