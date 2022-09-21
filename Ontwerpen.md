@@ -30,7 +30,11 @@ Hieronder zie je 2 screenshots met daarin het eindresultaat. In de eerste foto i
 
 # Tablet Versie
 
-<img width="49%" alt="Tablet Normaal overzicht" src="https://user-images.githubusercontent.com/112856412/191479035-b7db7571-e988-41e7-bac7-5043fb0f2799.png">
-<img width="49%" alt="Tablet Gallerij overzicht" src="https://user-images.githubusercontent.com/112856412/191479040-591729a1-9325-4d60-89b6-981f3cd5f610.png">
+<img width="50%" alt="Tablet Normaal overzicht" src="https://user-images.githubusercontent.com/112856412/191479035-b7db7571-e988-41e7-bac7-5043fb0f2799.png">
+<img width="50%" alt="Tablet Gallerij overzicht" src="https://user-images.githubusercontent.com/112856412/191479040-591729a1-9325-4d60-89b6-981f3cd5f610.png">
+
+# Mobiele Versie
+
+_Pending..._
 
 
