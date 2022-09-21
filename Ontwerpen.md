@@ -1,8 +1,7 @@
 # Ontwerpen
 
-## Schetsen
 
-* Wij hebben met een groepje van vijf allemaal schetsen gemaakt, we hebben persoonlijk allemaal de schetsen gedeeld en besproken.
+Wij hebben met een groepje van vijf allemaal schetsen gemaakt, we hebben persoonlijk allemaal de schetsen gedeeld en besproken.
 Naast dat we het ontwerp niet te standaard wouden houden, hielden we er ook rekening mee dat we maar 2 weken hebben om de squad page neer te zetten. 
 
 Dit is ons eerste project en zeker nu iedereen nog niet even veel kennis heeft op het gebied van coderen is de design niet te gek gemaakt. Wel hebben we gekozen voor functionaliteiten waar we nog niet mee bekend zijn of eerder mee hebben gewerkt. In dat op zich de uitdaging vooral niet uit de weg gaan maar hier gezamenlijk van leren.
