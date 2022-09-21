@@ -4,11 +4,11 @@ Naast dat we het ontwerp niet te standaard wouden houden, hielden we er ook reke
 Dit is ons eerste project en zeker nu iedereen nog niet even veel kennis heeft op het gebied van coderen is de design niet te gek gemaakt. Wel hebben we gekozen voor functionaliteiten waar we nog niet mee bekend zijn of eerder mee hebben gewerkt. In dat op zich de uitdaging vooral niet uit de weg gaan maar hier gezamenlijk van leren.
 
 
-## Dit is de oorspronkelijke schets waarvoor we hadden gekozen:
+### ## Dit is de oorspronkelijke schets waarvoor we hadden gekozen:
 
 <img alt="Oorspronkelijke schets" src="https://user-images.githubusercontent.com/62908209/190371598-e32df403-dd45-497c-b86b-8d1d8bc5f943.JPG" >
 
-## En later hebben we deze uitgewerkt naar een iets meer gedetailleerde schets zoals hieronder te zien
+### ## En later hebben we deze uitgewerkt naar een iets meer gedetailleerde schets zoals hieronder te zien
 
 <img alt="Final schets" src="https://user-images.githubusercontent.com/62908209/190374268-2ace8e80-7a29-4d4a-a695-7384094082ab.JPG">
 
@@ -16,11 +16,11 @@ Gaandeweg is het ontwerp natuurlijk wel wat veranderd. Tijdens het bouwen kom je
 
 Hieronder zie je 2 screenshots van het eind resultaat. In de eerste foto is het "Normaal overzicht" te zien, en de 2e het Gallerij overzicht.
 
-## Normale overzicht
+### Normale overzicht
 
 <img alt="Normale overzicht" src="https://user-images.githubusercontent.com/112856412/191473614-d00998f7-cc6e-4edf-bb38-c07c7ff0d5ad.png">
 
-## Gallerij overzicht
+### Gallerij overzicht
 
 <img alt="Gallerij overzicht" src="https://user-images.githubusercontent.com/112856412/191473656-7fb36aa8-1b72-4bb3-a48c-43049a350b09.png">
 
