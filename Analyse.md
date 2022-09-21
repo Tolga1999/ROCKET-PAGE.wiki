@@ -17,6 +17,10 @@ We hebben een team canvas gemaakt om elkaar beter te begrijpen en wat we verwach
 ***
 
 
+## Taken
+
+* Met elkaar hebben wij taken verdeeld, zodat we niet allemaal hetzelfde aan het doen waren. Elke week begonnen we bij elkaar om te bespreken wat er iedereen kon doen.
+
 
 
 
