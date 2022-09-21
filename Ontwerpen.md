@@ -8,7 +8,7 @@ Dit is ons eerste project en zeker nu iedereen nog niet even veel kennis heeft o
 
 <img alt="Oorspronkelijke schets" src="https://user-images.githubusercontent.com/62908209/190371598-e32df403-dd45-497c-b86b-8d1d8bc5f943.JPG" >
 
-###  En later hebben we deze uitgewerkt naar een iets meer gedetailleerde schets zoals hieronder te zien
+###  Deze hebben we uitgewerkt naar een iets meer gedetailleerde schets zoals hieronder te zien
 
 <img alt="Final schets" src="https://user-images.githubusercontent.com/62908209/190374268-2ace8e80-7a29-4d4a-a695-7384094082ab.JPG">
 
