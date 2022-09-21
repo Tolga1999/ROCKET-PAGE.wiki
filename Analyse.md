@@ -2,7 +2,7 @@
 
 
 
-* ### De opdracht is om een website te maken met alle visitekaartjes uit de squad.
+* De opdracht is om een website te maken met alle visitekaartjes uit de squad.
 We hebben een team canvas gemaakt om elkaar beter te begrijpen en wat we verwachten van elkaar.
 
 
