@@ -18,7 +18,7 @@ Dit is ons eerste project en zeker nu iedereen nog niet even veel kennis heeft o
 
 Gaandeweg is het ontwerp natuurlijk wel wat veranderd. Tijdens het bouwen kom je er altijd achter dat dingen anders of beter kunnen. Elementen worden toegevoegd, weggehaald en dan toch weer toegevoegd. Zo gaat dat in elk project. Maar in de grote lijnen volgen we nog steeds het oorspronkelijke ontwerp. 
 
-Hieronder zie je 2 screenshots met daarin het eindresultaat. In de eerste foto is het "Normaal overzicht" te zien, en de 2e het Gallerij overzicht.
+Hieronder zie je 2 screenshots met daarin het eindresultaat. In de eerste foto is het "Normaal overzicht" te zien, en de 2e het Gallerij overzicht. [Klik hier voor de live versie!](http://teamrocket.student.fdnd.nl/)
 
 # Normaal overzicht
 
