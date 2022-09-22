@@ -86,3 +86,9 @@ Het is mogelijk om in de overview een van de projecten aan te klikken. Als er op
 `<a class="gallery_link" href="#2" onclick="fotoFunction()">`
 
 ## Animaties
+
+https://user-images.githubusercontent.com/112857190/191694284-1f247695-a8f1-403a-be66-c91b0daf5153.mp4
+
+Hierboven staat een van de animaties die wij hebben toegevoegd aan onze website. Wij hebben vooral geanimeerd door middel van :hover. Om de animaties soepel te laten verlopen hebben we gezorgd dat niet alles tegelijk animeert maar dat er een animation delay en een ease in/out in zit. Op de tablet en mobiele variant kwamen wij er achter dat als je geen muis hebt je ook niet kunt hoveren, dit hebben wij getackeld door een media query te gebruiken die zorgt dat de animatie altijd aan staat als de gebruiker geen muis gebruikt. 
+
+
