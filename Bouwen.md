@@ -43,7 +43,8 @@ Tijdens de schetsfase zijn wij met ons groepje tegen een probleem aangelopen. De
 
 Toen de overview pagina klaar was moest deze nog in beeld gebracht worden. Dit was heel simpel op te lossen door een link naar een andere pagina toe te voegen maar dat werkte voor ons niet mooi. Het doen was om de overview in te laten vliegen over de standaard content. Door een knop toe te voegen aan de onderkant van de pagina is het in combinatie met JS mogelijk geweest te overview pagina in te laten vliegen.
 
-`let openGallery = new Boolean(false);
+```
+let openGallery = new Boolean(false);
 gallery = document.querySelector('.gallery')
 galleryOpenButton = document.getElementById('galleryOpenButton')
 galleryCloseButton = document.getElementById('galleryCloseButton')
@@ -77,7 +78,8 @@ function fotoFunction(){
 
 function logoFunction(){
     gallery.classList.remove('galleryTop')
-}`
+}
+```
 
 Het is mogelijk om in de overview een van de projecten aan te klikken. Als er op een project geklikt wordt sluit de overview automatisch en scroll je op de website naar het desbetreffende project toe. Om dit te bereiken hebben wij gebruik gemaakt van links die intern gelinkt zijn aan ID's van content op de website. Om daarbij ook de overview te sluiten wordt bij het klikken van de link ook de regel in de JS opgeroepen.
 
