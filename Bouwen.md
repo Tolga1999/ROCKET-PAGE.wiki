@@ -25,4 +25,14 @@ Zo ziet dat er uit in de CSS:
 }
 ```
 
-De slides zijn 33.3% breed zodat er op de desktop drie naast elkaar kunnen komen.
+Elk visite kaartje is een <section> element met een breedte van 33.3% op desktop, 50% op tablet en 100% op een telefoon.
+
+Omdat alle kaartjes anders zijn hebben we CSS toegepast om de kaartjes in de sections te croppen.
+```
+.background_format {
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center;
+}
+```
+Één van de interessantste en handigste dingen die we als groepje geleerd hebben op het gebied van CSS is `section:nth-child()`. Je kan zonder elke section een unieke class te geven zo toch elke sections appart stylen. Heel handig!
