@@ -36,3 +36,7 @@ Omdat alle kaartjes anders zijn hebben we CSS toegepast om de kaartjes in de sec
 }
 ```
 Één van de interessantste en handigste dingen die we als groepje geleerd hebben op het gebied van CSS is `section:nth-child()`. Je kan zonder elke section een unieke class te geven zo toch elke sections appart stylen. Heel handig!
+
+## De overview
+
+Tijdens de schetsfase zijn wij met ons groepje tegen een probleem aangelopen. De pagina die wij graag wilde gaan coderen was niet overzichtelijk genoeg. Door middel van een kleine brainstorm zijn we op de 'overview' pagina gekomen. De overview is gemaakt door middel van flexbox, hier hebben wij een workshop over gehad waardoor wij dit gelijk zelf konden implementeren in onze website. Het fijne aan flexbox is is dat je eigenlijk door het stijlen van één object een volledige reeks kan stijlen en het gelijk responsive is. 
