@@ -66,14 +66,6 @@ function fotoFunction(){
     fotoPersoon = document.querySelector('.gallery')
     fotoPersoon.classList.remove('galleryTop')
     galleryOpenButton.style.display = "inline"
-    
-}
-
-function fotoFunction(){
-    fotoPersoon = document.querySelector('.gallery')
-    fotoPersoon.classList.remove('galleryTop')
-    galleryOpenButton.style.display = "inline"
-    
 }
 
 function logoFunction(){
