@@ -9,7 +9,7 @@ Ik heb geleerd dat JS af en toe oplossingen te complex kan maken en dat je beter
 
 Verder heb ik geleerd dat animaties eigenlijk best makkelijk te gebruiken zijn binnen CSS, ik had altijd de gedachte dat animaties alleen maar met JS kon.
 
-## Wat heb ik geleerd binnen het project
+## Team canvas
 De team canvas is te vinden in de algemene wiki. [Algemene wiki](https://github.com/Tolga1999/ROCKET-PAGE/wiki/Analyse)
 
 ## Slot
